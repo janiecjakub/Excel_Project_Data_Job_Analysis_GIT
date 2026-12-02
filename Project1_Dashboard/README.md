@@ -42,3 +42,5 @@ The dashboard includes three dropdown lists that allow users to filter the data 
 ### KPI Cards
 
 The dashboard includes KPI cards that dynamically display key metrics based on the selected filters, allowing users to quickly monitor important figures such as median salary, the number of job postings, and the most popular platform for finding job opportunities in their desired roles.
+
+### Charts
