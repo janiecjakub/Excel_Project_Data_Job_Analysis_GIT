@@ -39,4 +39,6 @@ This dataset provides a foundation for exploring salary trends, comparing job op
 
 The dashboard includes three dropdown lists that allow users to filter the data by job title, country, and employment type. Each filter is controlled by *data validation* rules, ensuring that users can only select valid options and preventing incorrect inputs.  
 
-### The dashboard includes KPI cards that dynamically display key metrics based on selected filters, allowing users to quickly monitor important figures such as median salary, job count and also name of best job platform to look for desired role.
+### KPI Cards
+
+The dashboard includes KPI cards that dynamically display key metrics based on selected filters, allowing users to quickly monitor important figures such as median salary, job count and also name of best job platform to look for desired role.
