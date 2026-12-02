@@ -1,4 +1,28 @@
 # Salary Dashboard
 ![Salary & Skills Analysis](https://github.com/user-attachments/assets/6dafcc14-a44a-4aeb-9585-1755250dc3b7)
 
-[Checkout this project here!](Project1_Dashboard)  
+## Introduction
+
+This data jobs salary dashboard was designed to provide insights into salaries across different data-related roles and countries, helping job seekers make more informed career decisions.  
+The dashboard is based on an Excel dataset containing job postings from 2023 to 2026. The dataset includes detailed information about each job listing, such as:
+
+- Job Details: Job titles, job categories, and company names.
+
+- Location: Job locations, countries, and search locations.
+
+- Salary Information: Salary rates, average annual salaries, and average hourly salaries.
+
+- Employment Details: Employment types, work schedules, and remote work availability.
+
+- Job Requirements: Required skills, skill categories, and whether a degree is required.
+
+- Additional Information: Job posting dates, health insurance availability, and job posting sources.
+
+This dataset provides a foundation for exploring salary trends, comparing job opportunities, and identifying the most in-demand skills across the data job market.  
+
+## Dashboard File
+[Checkout this project here!](Project1_Dashboard) 
+
+## Excel Skills Used  
+The following Excel skills and techniques were uesd to develop this project:
+
