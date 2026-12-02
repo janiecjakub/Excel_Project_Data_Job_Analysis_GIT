@@ -37,18 +37,18 @@ This dataset provides a foundation for exploring salary trends, comparing job op
 
 ### Interactive filters
 
-<img width="1611" height="159" alt="Screenshot 2026-12-02 224259 - Copy - Copy" src="https://github.com/user-attachments/assets/2e4edf0e-dfdd-487e-8ce6-b17fc483a207" />
+<img width="1611" height="122" alt="Screenshot 2026-12-02 224259" src="https://github.com/user-attachments/assets/031b717f-2788-4603-97d3-f513a8eed8c5" />  
 
 The dashboard includes three dropdown lists that allow users to filter the data by job title, country, and employment type. Each filter is controlled by *data validation* rules, ensuring that users can only select valid options and preventing incorrect inputs.  
 
 ### KPI Cards
 
-<img width="1611" height="122" alt="Screenshot 2026-12-02 224259" src="https://github.com/user-attachments/assets/031b717f-2788-4603-97d3-f513a8eed8c5" />
+<img width="1611" height="159" alt="Screenshot 2026-12-02 224259 - Copy - Copy" src="https://github.com/user-attachments/assets/2e4edf0e-dfdd-487e-8ce6-b17fc483a207" />  
 
 
 The dashboard includes KPI cards that dynamically display key metrics based on the selected filters, allowing users to quickly monitor important figures such as median salary, the number of job postings, and the most popular platform for finding job opportunities in their desired roles.
 
 ### Charts
 
-<img width="1611" height="323" alt="Screenshot 2026-12-02 224259 - Copy" src="https://github.com/user-attachments/assets/4bb3dd56-0a6a-4148-8db3-91f0b8a81ba8" />
+<img width="1611" height="323" alt="Screenshot 2026-12-02 224259 - Copy" src="https://github.com/user-attachments/assets/4bb3dd56-0a6a-4148-8db3-91f0b8a81ba8" />  
 
