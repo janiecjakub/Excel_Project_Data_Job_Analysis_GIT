@@ -4,6 +4,19 @@
 ## Introduction
 
 This data jobs salary dashboard was designed to provide insights into salaries across different data-related roles and countries, helping job seekers make more informed career decisions.  
+
+## Dashboard File
+[Checkout this project here!](Project1_Dashboard) 
+
+## Excel Skills Used  
+The following Excel skills and techniques were uesd to develop this project:
+
+- **Formulas and functions**
+- **Charts**
+- **Data Validation**
+
+## Data Jobs Dataset
+
 The dashboard is based on an Excel dataset containing job postings from 2023 to 2026. The dataset includes detailed information about each job listing, such as:
 
 - Job Details: Job titles, job categories, and company names.
@@ -19,10 +32,4 @@ The dashboard is based on an Excel dataset containing job postings from 2023 to 
 - Additional Information: Job posting dates, health insurance availability, and job posting sources.
 
 This dataset provides a foundation for exploring salary trends, comparing job opportunities, and identifying the most in-demand skills across the data job market.  
-
-## Dashboard File
-[Checkout this project here!](Project1_Dashboard) 
-
-## Excel Skills Used  
-The following Excel skills and techniques were uesd to develop this project:
 
