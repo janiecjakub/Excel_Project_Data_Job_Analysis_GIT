@@ -46,9 +46,12 @@ The dashboard includes three dropdown lists that allow users to filter the data 
 <img width="1611" height="159" alt="Screenshot 2026-12-02 224259 - Copy - Copy" src="https://github.com/user-attachments/assets/2e4edf0e-dfdd-487e-8ce6-b17fc483a207" />  
 
 
-The dashboard includes KPI cards that dynamically display key metrics based on the selected filters, allowing users to quickly monitor important figures such as median salary, the number of job postings, and the most popular platform for finding job opportunities in their desired roles.
+The dashboard features KPI cards that dynamically display key metrics based on the selected filters, allowing users to quickly monitor important figures such as median salary, the number of job postings, and the most popular platform for finding job opportunities in their desired roles.
 
 ### Charts
 
 <img width="1611" height="323" alt="Screenshot 2026-12-02 224259 - Copy" src="https://github.com/user-attachments/assets/4bb3dd56-0a6a-4148-8db3-91f0b8a81ba8" />  
 
+The dashboard uses Excel charts to compare median salaries across different job positions and countries. A horizontal bar chart makes salary differences easy to interpret, while a color-coded map visualizes salary levels across the global job market. These visualizations reveal salary trends, highlighting that senior and engineering roles generally offer higher compensation than analyst positions, as well as variations in salaries between countries.
+
+## Formulas and Functions
