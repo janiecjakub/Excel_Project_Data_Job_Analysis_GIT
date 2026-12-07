@@ -55,3 +55,54 @@ The dashboard features KPI cards that dynamically display key metrics based on t
 The dashboard uses Excel charts to compare median salaries across different job positions and countries. A horizontal bar chart makes salary differences easy to interpret, while a color-coded map visualizes salary levels across the global job market. These visualizations reveal salary trends, highlighting that senior and engineering roles generally offer higher compensation than analyst positions, as well as variations in salaries between countries.
 
 ## Formulas and Functions
+
+### Median Salary by Job Titles
+
+```excel
+=MEDIAN(
+    IF(
+        (jobs[job_title_short]=A2)*
+        (jobs[job_country]=country)*
+        (ISNUMBER(SEARCH(type,jobs[job_schedule_type])))*
+        (jobs[salary_year_avg]<>0),
+        jobs[salary_year_avg]
+    )
+)
+```
+
+**Formula Explanation:**
+
+- **Multi-Criteria Filtering:** Filters salary data based on job title, country, and schedule type while excluding records with zero salary values.
+- **Array Calculation:** Combines the `MEDIAN()` and `IF()` functions to calculate the median salary from records that meet all specified conditions.
+- **Dynamic Analysis:** Allows users to explore salary differences across job titles, countries, and employment types.
+- **Formula Purpose:** Calculates the median annual salary based on the selected job title, country, and schedule type. The result is displayed in the dashboard table.
+
+### Count of Job Schedule Types
+
+```excel
+=FILTER(J2#,(NOT(ISNUMBER(SEARCH("and",J2#))+ISNUMBER(SEARCH(",",J2#))))*(J2#<>0))
+```
+
+**Formula Explanation:**
+
+- **Data Filtering:** Uses the `FILTER()` function to remove entries containing the words "and" or commas.
+- **Excluding Invalid Values:** Removes zero values from the resulting list.
+- **Dynamic Results:** Automatically updates the output when the source data changes.
+- **Formula Purpose:** Generates a filtered list of job schedule types used as a source for the dashboard's selection options.
+## Data Validation
+
+### Filtered Lists
+
+Data Validation was implemented for the **Job Title**, **Country**, and **Employment Type** selection fields using predefined lists.
+
+This approach provides several benefits:
+
+- **Consistent Input:** Restricts user selections to predefined values.
+- **Error Prevention:** Prevents invalid or inconsistent entries.
+- **Improved Usability:** Simplifies dashboard navigation and ensures that filters return accurate results.
+
+## Conclusion
+
+This project allowed me to explore salary trends across various data-related job titles using Excel. Based on a dataset from my Excel course, I developed an interactive dashboard that enables users to compare median salaries by job title, country, and employment type.
+
+By combining Excel formulas, dynamic arrays, and Data Validation, I created a tool that provides insights into salary differences across geographical markets and employment arrangements. The analysis can help job seekers better understand salary trends and make more informed career decisions.
