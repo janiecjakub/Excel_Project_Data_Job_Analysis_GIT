@@ -48,11 +48,11 @@ Next, I transformed both queries by changing column data types, removing unneces
 
 - 📊 `data_jobs_all`
 
-  [Screenshot 1]()
+  <!--[Screenshot 1]()-->
 
 - 🛠️ `data_job_skills`
 
-  [Screenshot 2]()
+  <!--[Screenshot 1]()-->
 
 #### Load
 
@@ -60,11 +60,11 @@ Finally, I loaded both transformed queries into the Excel workbook, preparing th
 
 -  `data_jobs_all`
 
-  [Screenshot 3]()
+  <!--[Screenshot 1]()-->
 
 - `data_job_skills`
 
-  [Screenshot 4]()
+  <!--[Screenshot 1]()-->
 
 ### Analysis
 
@@ -73,7 +73,7 @@ Finally, I loaded both transformed queries into the Excel workbook, preparing th
 - The analysis shows a positive relationship between the number of skills required in job postings and median salaries, particularly for positions such as Senior Data Engineer and Data Scientist.
 - Roles requiring fewer skills, such as Business Analyst, generally offer lower median salaries. This suggests that more specialized skill sets may be associated with higher earning potential.
 
-[View Chart 1]()
+<!--[Screenshot 1]()-->
 
 
 These findings highlight the importance of developing a diverse and relevant skill set. Acquiring additional technical skills can improve career opportunities and potentially increase earning potential, especially when targeting more specialized data roles.
@@ -113,7 +113,7 @@ Median Salary := MEDIAN(data_jobs_all[salary_year_avg])
 - The comparison between Poland and other countries reveals differences in salary levels across various data-related roles. These differences may be influenced by local economic conditions, demand for technical skills, and the development of the technology sector.
 - Comparing salaries across these regions provides a better understanding of how the Polish data job market differs from the international market.
 
-[View Chart 2]()
+<!--[Screenshot 1]()-->
 
 
 Understanding salary differences between Poland and other countries can help data professionals evaluate their career opportunities, make more informed career decisions, and prepare for salary negotiations. It also provides companies with useful insights when setting competitive compensation levels.
@@ -133,13 +133,13 @@ Understanding salary differences between Poland and other countries can help dat
 
 I created a relationship between the two tables using the `job_id` column.
 
-[View Screenshot 5]()
+<!--[Screenshot 1]()-->
 
 #### Power Pivot Menu
 
 I used the Power Pivot menu to manage the Data Model and create measures, making the analysis more efficient.
 
-[View Screenshot 6]()
+<!--[Screenshot 1]()-->
 
 ### Analysis
 
@@ -149,7 +149,7 @@ I used the Power Pivot menu to manage the Data Model and create measures, making
 - Cloud technologies such as AWS and Azure are also highly востребованы in the data job market, reflecting the growing importance of cloud computing and big data solutions.
 - The results show that both fundamental programming skills and knowledge of modern cloud technologies are valuable for data professionals.
 
-[View Chart 3]()
+<!--[Screenshot 1]()-->
 
 Understanding which skills are most frequently requested by employers helps data professionals identify areas for improvement and prioritize their learning. It also highlights the technologies that are worth focusing on when preparing for a career in data.
 
@@ -176,7 +176,7 @@ To improve the chart's readability, I added chart and axis titles, removed unnec
 - Skills such as PowerPoint and Word show lower median salaries and skill likelihood, indicating that they are less specialized in the context of high-paying technical roles.
 - The comparison between salary levels and skill demand helps identify which technical skills offer the strongest combination of market demand and earning potential.
 
-[View Chart 4]()
+<!--[Screenshot 1]()-->
 
 This analysis highlights the importance of investing time in developing valuable technical skills such as Python and SQL. These skills are frequently associated with higher-paying data roles and can help professionals improve their position in the competitive technology job market.
 
